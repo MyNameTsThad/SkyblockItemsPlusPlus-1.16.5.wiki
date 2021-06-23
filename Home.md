@@ -1,0 +1,14 @@
+### **Welcome to the SkyblockItems++ Wiki!**
+This wiki is about all the Hypixel Skyblock's Items and Mechanics that are ported to a more-vanilla experience!
+(The mod and the wiki are still WIP, comments and suggestions are appricated!
+
+If you wish to view the **Hypixel Skyblock Wiki** (Fandom), Click here: https://hypixel-skyblock.fandom.com/wiki
+
+
+***
+
+### **Table Of Contents**
+       * Introduction
+       * Items
+       * Blocks
+       * Main Mechanics
