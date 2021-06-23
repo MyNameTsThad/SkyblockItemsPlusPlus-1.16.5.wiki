@@ -8,7 +8,7 @@ If you wish to view the **Hypixel Skyblock Wiki** (Fandom), Click here: https://
 ***
 
 ### **Table Of Contents**
-       * Introduction
-       * Items
-       * Blocks
-       * Main Mechanics
+* [Introduction](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Introduction)
+* Items
+* Blocks
+* Main Mechanics
