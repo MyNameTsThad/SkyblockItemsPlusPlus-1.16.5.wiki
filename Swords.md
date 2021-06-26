@@ -19,3 +19,5 @@
 * Aspect of the End
 * Netherite Plated Diamond Sword
 * Hardened Refined Netherite Sword
+
+(Hypixel Skyblock Wiki: https://hypixel-skyblock.fandom.com/wiki/Swords)
