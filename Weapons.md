@@ -1,5 +1,6 @@
 * Back to [Home](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki)
-* Back to [Introduction](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Introduction)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤGo to [Tools](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Tools) >
+* Back to [Introduction](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Introduction)
+* Go to [Tools](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Tools) >
 ***
 ### **Weapons**
 **Weapons** are a type of items that specify on dealing damage to a certain target, regardless of the shape of form of the item.
