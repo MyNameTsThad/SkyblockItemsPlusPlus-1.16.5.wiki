@@ -1,6 +1,7 @@
 * Back to [Home](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Home)
 * Back to [Introduction](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Introduction)
-* Back to [Weapons](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Weapons)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤGo to [Bows](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Bows) >
+* Back to [Weapons](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Weapons)
+* Go to [Bows](https://github.com/MyNameTsThad/SkyblockItemsPlusPlus-1.16.5/wiki/Bows) >
 ***
 ### **Swords**
 **Swords**  is any melee Weapon which has a _**Sword**_ Tag, regardless of its shape or ability. They can be Enchanted and Reforged to modify their Stats/effectiveness.
